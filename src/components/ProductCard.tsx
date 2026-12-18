@@ -9,7 +9,7 @@ interface ProductCardProps {
 }
 
 // Placeholder store WhatsApp number (format: 628xxx without + or leading 0).
-const WHATSAPP_NUMBER = "6281200000000";
+const WHATSAPP_NUMBER = "6285379515740";
 
 /** Displays a refined product card with image fallback, category tag, tabular IDR price, and WhatsApp CTA. */
 export default function ProductCard({ product }: ProductCardProps) {
@@ -96,8 +96,8 @@ export default function ProductCard({ product }: ProductCardProps) {
             target="_blank"
             rel="noopener noreferrer"
             className={`mt-4 inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent focus-visible:ring-offset-2 ${isOutOfStock
-                ? "border border-[#D6D3D1] bg-[#F5F5F4] text-brand-text hover:bg-stone-200"
-                : "bg-brand-whatsapp text-white hover:bg-brand-whatsapp-hover"
+              ? "border border-[#D6D3D1] bg-[#F5F5F4] text-brand-text hover:bg-stone-200"
+              : "bg-brand-whatsapp text-white hover:bg-brand-whatsapp-hover"
               }`}
           >
             <span>
