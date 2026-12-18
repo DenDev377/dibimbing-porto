@@ -33,9 +33,8 @@ export default function ProductCard({ product }: ProductCardProps) {
         )}
         {showFallback ? (
           <div
-            className={`flex h-full w-full flex-col items-center justify-center gap-2 px-4 text-center text-brand-muted ${
-              isOutOfStock ? "opacity-60" : ""
-            }`}
+            className={`flex h-full w-full flex-col items-center justify-center gap-2 px-4 text-center text-brand-muted ${isOutOfStock ? "opacity-60" : ""
+              }`}
           >
             <svg
               aria-hidden="true"
@@ -57,9 +56,8 @@ export default function ProductCard({ product }: ProductCardProps) {
           <img
             src={product.thumbnail}
             alt={product.title}
-            className={`h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03] ${
-              isOutOfStock ? "opacity-60" : ""
-            }`}
+            className={`h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03] ${isOutOfStock ? "opacity-60" : ""
+              }`}
             loading="lazy"
             onError={() => setImgError(true)}
           />
@@ -70,6 +68,14 @@ export default function ProductCard({ product }: ProductCardProps) {
         <div className="flex items-center justify-between gap-2">
           <span className="inline-block rounded-full bg-orange-50 px-3 py-1 text-xs font-semibold capitalize text-brand-accent">
             {product.tags?.[0] ?? product.category}
+          </span>
+          <span className="inline-flex items-center gap-1.5 text-xs font-medium text-brand-muted">
+            <span
+              aria-hidden="true"
+              className={`h-1.5 w-1.5 rounded-full ${isOutOfStock ? "bg-[#B91C1C]" : "bg-brand-whatsapp"
+                }`}
+            />
+            {isOutOfStock ? "Habis" : `Stok: ${product.stock}`}
           </span>
         </div>
 
@@ -89,11 +95,10 @@ export default function ProductCard({ product }: ProductCardProps) {
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className={`mt-4 inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent focus-visible:ring-offset-2 ${
-              isOutOfStock
+            className={`mt-4 inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent focus-visible:ring-offset-2 ${isOutOfStock
                 ? "border border-[#D6D3D1] bg-[#F5F5F4] text-brand-text hover:bg-stone-200"
                 : "bg-brand-whatsapp text-white hover:bg-brand-whatsapp-hover"
-            }`}
+              }`}
           >
             <span>
               {isOutOfStock

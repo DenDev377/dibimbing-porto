@@ -1,4 +1,4 @@
-# Desain Katalog Produk — Usaha Food (UMKM)
+# Desain Katalog Produk — Usaha Daily Mart / Groceries (UMKM)
 
 **Target Pengguna:** Pelanggan Gen Z (mayoritas mengakses dari layar HP)  
 **Data per Produk:** `thumbnail`, `title`, `category`, `price`, `stock`  
@@ -10,7 +10,7 @@
 
 ### A. Urutan Informasi di Kartu Produk (dari paling penting)
 1. **Foto Produk (`thumbnail`) di bagian paling atas kartu**  
-   *Alasan:* Untuk produk makanan dan pelanggan Gen Z, visual adalah daya tarik pertama yang langsung membangun selera sebelum mereka membaca detail lain.
+   *Alasan:* Untuk produk kebutuhan harian dan bahan makanan bagi pelanggan Gen Z, visual adalah daya tarik pertama sebelum mereka membaca detail lain.
 2. **Label Kategori (`category`) & Status Stok (`stock`) sebagai badge kecil di bawah atau sudut foto**  
    *Alasan:* Pelanggan langsung tahu jenis produknya sesuai kebiasaan mencari per kategori, dan langsung melihat apakah menu masih tersedia atau sedang *"Stok habis"* tanpa perlu menebak.
 3. **Nama Produk (`title`) dengan teks tebal dan jelas (maksimal 2 baris)**  
@@ -60,13 +60,13 @@ Semua pesan di bawah menggunakan bahasa yang ramah, singkat, dan mudah dipahami 
 
 ### 1. Produk Sedang Dimuat
 - **Apa yang dilihat pelanggan:**  
-  Beberapa bingkai kartu bayangan berwarna abu-abu lembut yang berkedip halus (jumlah sekitar 6 kartu placeholder) di area daftar produk, disertai kalimat singkat di atasnya: *"Sebentar ya, daftar menu sedang disiapkan..."*
+  Beberapa bingkai kartu bayangan berwarna abu-abu lembut yang berkedip halus (jumlah sekitar 6 kartu placeholder) di area daftar produk, disertai kalimat singkat di atasnya: *"Sebentar ya, daftar produk sedang disiapkan..."*
 - **Apa yang bisa mereka lakukan berikutnya:**  
   Menunggu beberapa detik hingga foto, nama, dan harga menu muncul otomatis. Kolom pencarian dan halaman tetap rapi dan tidak loncat-loncat.
 
 ### 2. Gagal Memuat Produk
 - **Apa yang dilihat pelanggan:**  
-  Kotak pemberitahuan berwarna lembut di tengah halaman dengan ikon tanda seru ramah, judul **"Waduh, daftar menu belum bisa ditampilkan"**, dan penjelasan singkat: *"Koneksi internet mungkin sedang terganggu atau toko sedang sibuk. Silakan coba muat ulang sebentar lagi."* Di bawahnya ada satu tombol besar **"Coba Lagi"**.
+  Kotak pemberitahuan berwarna lembut di tengah halaman dengan ikon tanda seru ramah, judul **"Waduh, daftar produk belum bisa ditampilkan"**, dan penjelasan singkat: *"Koneksi internet mungkin sedang terganggu atau toko sedang sibuk. Silakan coba muat ulang sebentar lagi."* Di bawahnya ada satu tombol besar **"Coba Lagi"**.
 - **Apa yang bisa mereka lakukan berikutnya:**  
   Menekan tombol **"Coba Lagi"** untuk memuat ulang daftar menu, memeriksa koneksi internet di HP mereka, atau menekan tautan **"Kembali ke Beranda"** jika ingin melihat halaman utama terlebih dahulu.
 

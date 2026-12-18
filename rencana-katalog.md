@@ -1,4 +1,4 @@
-# Rencana Katalog Produk — Usaha Food (UMKM)
+# Rencana Katalog Produk — Usaha Daily Mart / Groceries (UMKM)
 
 **Target Pengguna:** Pelanggan Gen Z  
 **Pendekatan Teknis:** Next.js, Tailwind CSS, dan TypeScript (menggunakan data produk dari DummyJSON, dibuat dari nol dengan struktur sederhana untuk pemula)
@@ -21,7 +21,7 @@ Sesuai batasan proyek, katalog ini **tidak** menyertakan login, keranjang belanj
 | 2 | **Pencarian (Search)** | Memudahkan pelanggan Gen Z langsung mengetik nama makanan/minuman yang dicari tanpa harus menggulir daftar yang panjang. |
 | 3 | **Filter Kategori** | Menjawab kebiasaan pelanggan yang mencari produk berdasarkan kategori (misalnya camilan, minuman, bahan makanan) sehingga pilihan lebih cepat ditemukan. |
 | 4 | **Tombol Pesan WhatsApp** | Menghubungkan ketertarikan pelanggan langsung ke chat WhatsApp pemilik usaha dengan pesan otomatis berisi nama produk, sehingga pemesanan tetap praktis tanpa sistem keranjang atau pembayaran. |
-| 5 | **Satu Keputusan Bisnis** | Menentukan aturan tampilan bisnis utama (misalnya kebijakan stok habis, mata uang Rupiah, atau penanda produk favorit) agar katalog terasa nyata dan sesuai kebutuhan usaha Food. |
+| 5 | **Satu Keputusan Bisnis** | Menentukan aturan tampilan bisnis utama (misalnya kebijakan stok habis, mata uang Rupiah, atau penanda produk favorit) agar katalog terasa nyata dan sesuai kebutuhan usaha Daily Mart / Groceries. |
 
 ---
 
@@ -46,9 +46,11 @@ Pengerjaan dibagi menjadi langkah kecil agar mudah diikuti pemula dan bisa diuji
 
 ## 4. 3 Pilihan Keputusan Bisnis (Silakan Pilih Satu)
 
-> **Keputusan terpilih:** **Opsi A** — Produk dengan stok `0` tetap ditampilkan dengan label **"Stok habis"** dan tombol WhatsApp berubah menjadi **"Kabari saya kalau tersedia"**.
+> **Keputusan terpilih:** **Opsi A** — Produk dengan stok `0` tetap ditampilkan dengan label **"Stok habis"** dan tombol WhatsApp berubah menjadi **"Kabari saya kalau tersedia"**.  
+> **Alasan:** Pelanggan Gen Z tetap mengetahui variasi produk toko yang dimiliki usaha Daily Mart / Groceries meskipun sedang kosong, dan pemilik usaha tetap mendapat peluang penjualan lewat permintaan restock di WhatsApp tanpa membuat pelanggan kebingungan.  
+> *(Catatan pengembangan lanjutan: fitur konversi harga ke Rupiah dengan keterangan **"Harga perkiraan"** dari Opsi B juga diterapkan agar harga langsung mudah dipahami pelanggan Indonesia dan mengurangi pertanyaan berulang ke admin.)*
 
-Berikut tiga opsi keputusan bisnis yang paling relevan untuk usaha Food dengan target pelanggan Gen Z:
+Berikut tiga opsi keputusan bisnis yang paling relevan untuk usaha Daily Mart / Groceries dengan target pelanggan Gen Z:
 
 ### Opsi A — Tampilkan Produk Stok Habis dengan Label "Stok Habis" & Tombol "Kabari Saya"
 Produk dengan stok `0` tetap ditampilkan di katalog dengan tanda jelas **"Stok habis"**, dan tombol WhatsApp-nya berubah menjadi **"Kabari saya kalau tersedia"**.
@@ -101,6 +103,5 @@ Sumber contoh data: `https://dummyjson.com/products?limit=3` (produk pertama, `i
 
 ---
 
-**Langkah berikutnya:**  
-Lanjut ke **Tahap 2 (Design)** untuk menyusun `desain-katalog.md` (rancangan kartu, halaman, warna/font, serta seluruh kondisi loading, gagal, kosong, stok habis, dan foto tidak muncul).
+**Status:** Implementasi selesai dibangun pada proyek Next.js + Tailwind CSS + TypeScript (`src/app/page.tsx`, `src/app/katalog/page.tsx`, `src/components/ProductCard.tsx`, `src/app/api/products/route.ts`) dan dilengkapi dokumentasi desain di [desain-katalog.md](desain-katalog.md).
 

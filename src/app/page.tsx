@@ -33,9 +33,24 @@ const techStack: TechSkill[] = [
 
 const projectHighlights = [
   "Endpoint API terpusat di server melalui environment (.env)",
-  "Konversi harga otomatis ke Rupiah dengan filter rentang harga",
+  "Info stok tersedia & konversi harga Rupiah mengurangi chat berulang ke admin",
   "Menu kategori horizontal, pencarian cepat, dan pengurutan real-time",
-  "Integrasi pemesanan WhatsApp langsung & status stok habis",
+  "Integrasi pemesanan WhatsApp langsung & tombol notifikasi saat stok habis",
+];
+
+const businessDecisions = [
+  {
+    title: "Produk Stok 0 Tetap Tampil dengan Label “Stok Habis”",
+    detail: "Tombol berubah menjadi “Kabari saya kalau tersedia” lewat WhatsApp.",
+    reason:
+      "Alasan: Pelanggan Gen Z tetap mengetahui variasi produk toko meskipun sedang kosong, dan pemilik usaha tetap bisa menangkap minat pembeli lewat permintaan restock.",
+  },
+  {
+    title: "Harga API Dikonversi ke Rupiah (IDR)",
+    detail: "Menggunakan kurs tetap Rp16.000 dengan keterangan “Harga perkiraan”.",
+    reason:
+      "Alasan: Pelanggan langsung memahami perkiraan harga tanpa harus menghitung kurs dolar sendiri, sehingga mengurangi pertanyaan harga berulang ke admin.",
+  },
 ];
 
 /** Stripe-inspired editorial portfolio landing page for Dendi Ananda Putra. */
@@ -170,10 +185,10 @@ export default function HomePage() {
                   <div className="flex items-center justify-between rounded-2xl border border-brand-border/90 bg-brand-bg p-3.5">
                     <div>
                       <span className="text-[11px] font-semibold uppercase tracking-wider text-brand-accent">
-                        Buah &amp; Segar
+                        Daily Mart &middot; Groceries
                       </span>
                       <p className="mt-0.5 text-sm font-bold text-brand-text">
-                        Menu Makanan &amp; Bahan Pokok
+                        Bahan Makanan &amp; Kebutuhan Harian
                       </p>
                     </div>
                     <span className="tabular-nums text-sm font-bold text-brand-text">
@@ -333,10 +348,11 @@ export default function HomePage() {
                     Katalog Produk Interaktif
                   </h3>
                   <p className="mt-4 text-sm leading-[1.75] text-brand-muted sm:text-base">
-                    Solusi katalog digital untuk usaha Food dengan target
+                    Solusi katalog digital untuk usaha Daily Mart (bahan
+                    makanan, minuman, dan kebutuhan harian) dengan target
                     pelanggan Gen Z. Menggantikan pengiriman foto satu per satu
                     lewat WhatsApp menjadi etalase web yang mudah dicari,
-                    difilter per menu kategori, dan langsung terhubung ke chat
+                    difilter per kategori produk, dan langsung terhubung ke chat
                     pemesanan.
                   </p>
 
@@ -412,6 +428,29 @@ export default function HomePage() {
                 </div>
               </div>
             </article>
+
+            {/* Studi Kasus & Alasan Keputusan Bisnis */}
+            <div className="mt-8 grid grid-cols-1 gap-5 md:grid-cols-2">
+              {businessDecisions.map((decision) => (
+                <article
+                  key={decision.title}
+                  className="rounded-2xl border border-brand-border bg-brand-card p-6 sm:p-7"
+                >
+                  <p className="text-xs font-semibold uppercase tracking-[0.12em] text-brand-accent">
+                    Keputusan Bisnis
+                  </p>
+                  <h3 className="mt-2 text-lg font-bold text-brand-text">
+                    {decision.title}
+                  </h3>
+                  <p className="mt-2 text-sm font-medium text-brand-text/90">
+                    {decision.detail}
+                  </p>
+                  <p className="mt-3 border-t border-brand-border/70 pt-3 text-sm leading-relaxed text-brand-muted">
+                    {decision.reason}
+                  </p>
+                </article>
+              ))}
+            </div>
           </div>
         </section>
       </main>

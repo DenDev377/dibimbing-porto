@@ -196,13 +196,14 @@ export default function KatalogPage() {
                 aria-hidden="true"
                 className="h-1.5 w-1.5 rounded-full bg-brand-accent"
               />
-              Katalog Usaha Food
+              Daily Mart &middot; Groceries
             </div>
             <h1 className="text-3xl font-bold tracking-[-0.03em] text-brand-text sm:text-4xl">
-              Katalog Menu Food
+              Katalog Daily Mart
             </h1>
             <p className="text-sm leading-[1.7] text-brand-muted sm:text-base">
-              Pilih kategori menu di bawah, cari produk favoritmu, lalu pesan
+              Pilihan bahan makanan, minuman, dan kebutuhan harian. Pilih
+              kategori di bawah, cari produk yang dibutuhkan, lalu pesan
               langsung lewat WhatsApp tanpa menunggu foto satu per satu.
             </p>
           </div>
@@ -211,7 +212,7 @@ export default function KatalogPage() {
             <div className="grid grid-cols-2 gap-3 rounded-2xl border border-brand-border bg-brand-card p-3.5 shadow-[0_2px_10px_-4px_rgba(28,25,23,0.06)] sm:flex sm:items-center sm:gap-5 sm:px-5">
               <div>
                 <p className="text-[11px] font-semibold uppercase tracking-wider text-brand-muted">
-                  Total Menu
+                  Total Produk
                 </p>
                 <p className="tabular-nums mt-0.5 text-base font-bold text-brand-text">
                   {products.length} Produk
@@ -236,7 +237,7 @@ export default function KatalogPage() {
         {isLoading && (
           <section aria-label="Memuat daftar produk">
             <p className="mb-5 text-sm font-medium text-brand-muted">
-              Sebentar ya, daftar menu sedang disiapkan...
+              Sebentar ya, daftar produk sedang disiapkan...
             </p>
             <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3 xl:grid-cols-4">
               {Array.from({ length: 6 }).map((_, index) => (
@@ -263,7 +264,7 @@ export default function KatalogPage() {
             className="mx-auto my-10 max-w-lg rounded-2xl border border-red-200 bg-[#FEF2F2] p-8 text-center text-[#991B1B]"
           >
             <h2 className="text-lg font-bold">
-              Waduh, daftar menu belum bisa ditampilkan
+              Waduh, daftar produk belum bisa ditampilkan
             </h2>
             <p className="mt-2 text-sm leading-relaxed">{error}</p>
             <button
@@ -279,10 +280,10 @@ export default function KatalogPage() {
         {!isLoading && !error && products.length === 0 && (
           <section className="mx-auto my-10 max-w-lg rounded-2xl border border-brand-border bg-brand-card p-8 text-center">
             <h2 className="text-lg font-bold text-brand-text">
-              Belum ada menu yang tersedia saat ini
+              Belum ada produk yang tersedia saat ini
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-brand-muted">
-              Daftar menu toko sedang kosong. Silakan muat ulang beberapa saat
+              Daftar produk toko sedang kosong. Silakan muat ulang beberapa saat
               lagi.
             </p>
             <button
@@ -421,7 +422,7 @@ export default function KatalogPage() {
                         : "border border-brand-border bg-brand-bg text-brand-text hover:border-brand-accent/60 hover:text-brand-accent"
                     }`}
                   >
-                    <span>Semua Menu</span>
+                    <span>Semua Produk</span>
                     <span
                       className={`tabular-nums rounded-full px-2 py-0.5 text-xs ${
                         selectedCategory === "all"
@@ -472,7 +473,8 @@ export default function KatalogPage() {
                       {filteredProducts.length}
                     </strong>{" "}
                     dari{" "}
-                    <span className="tabular-nums">{products.length}</span> menu
+                    <span className="tabular-nums">{products.length}</span>{" "}
+                    produk
                   </span>
 
                   {searchQuery.trim() !== "" && (
@@ -553,7 +555,7 @@ export default function KatalogPage() {
                   Produk tidak ditemukan
                 </h2>
                 <p className="mt-2 text-sm leading-relaxed text-brand-muted">
-                  Coba pakai kata kunci lain, pilih menu &apos;Semua Menu&apos;,
+                  Coba pakai kata kunci lain, pilih &apos;Semua Produk&apos;,
                   atau atur ulang filter harga yang sedang aktif.
                 </p>
                 <button
@@ -580,7 +582,7 @@ export default function KatalogPage() {
       <footer className="mt-12 border-t border-brand-border bg-brand-bg">
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-3 px-5 py-7 text-xs text-brand-muted sm:flex-row sm:items-center sm:px-8 sm:text-sm lg:px-10">
           <p>
-            Katalog Menu Food &middot; Dikembangkan oleh Dendi Ananda Putra
+            Katalog Daily Mart &middot; Dikembangkan oleh Dendi Ananda Putra
           </p>
           <Link
             href="/"
