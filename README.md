@@ -45,11 +45,4 @@ Buka `http://localhost:3000` di browser.
 
 ### Konfigurasi Environment (`.env`)
 
-Lihat contoh pada `.env.example`:
-
-```env
-PRODUCTS_API_URL=https://dummyjson.com/products/category/groceries?limit=0
-```
-
-*(Opsional: atur `NEXT_PUBLIC_WHATSAPP_NUMBER=628xxxxxxxxxx` jika ingin mengganti nomor WhatsApp placeholder.)*
 
